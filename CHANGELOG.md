@@ -1,3 +1,9 @@
+## [1.1.5](https://github.com/disafronov/semantic-shell-template/compare/v1.1.4...v1.1.5) (2026-12-07)
+
+### Code Refactoring
+
+* sync from disafronov/semantic-basic-template v4.0.5 ([a6a5150](https://github.com/disafronov/semantic-shell-template/commit/a6a51504852edd2d0ebda81936e79fd026302483))
+
 ## [1.1.4](https://github.com/disafronov/semantic-shell-template/compare/v1.1.3...v1.1.4) (2026-11-23)
 
 ### Code Refactoring
